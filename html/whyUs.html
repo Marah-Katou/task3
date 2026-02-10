@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>لماذا نحن </title>
+  <link rel="stylesheet" href="../css/whyUs.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      🦷 Dental Clinic
+    </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../html/priec.html">اسعارنا</a></li>
+        <li><a href="../html/whyUs.html">لماذا نحن</a></li>
+        <li><a href="../html/ser.html">خدماتنا</a></li>
+        <li><a href="../html/slution.html">حلول طب الأسنان</a></li>
+        <li><a href="../html/team.html">كادر العمل</a></li>
+        <li><a href="../index.html" class="btn-nav">الرئيسية</a></li>
+      </ul>
+    </nav>
+
+    <div class="menu-toggle" id="menu-toggle">
+      ☰
+    </div>
+  </div>
+</header>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>لماذا تختار عيادتنا؟</h1>
+      <p>
+        لأن ابتسامتك تستحق أفضل رعاية طبية تجمع بين الخبرة، التكنولوجيا الحديثة، والاهتمام الإنساني.
+      </p>
+      <button>احجز موعدك الآن</button>
+    </div>
+
+  </section>
+
+
+
+  <section class="features">
+    <h2>لماذا نحن؟</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3> كادر طبي محترف</h3>
+        <p>فريق من أطباء الأسنان ذوي خبرة عالية.</p>
+      </div>
+
+      <div class="card">
+        <h3> أحدث التقنيات</h3>
+        <p>نستخدم أحدث الأجهزة والتقنيات الطبية.</p>
+      </div>
+
+      <div class="card">
+        <h3> راحة المريض</h3>
+        <p>بيئة مريحة وخالية من التوتر.</p>
+      </div>
+
+      <div class="card">
+        <h3> أسعار مناسبة</h3>
+        <p>خدمات عالية الجودة بأسعار مناسبة.</p>
+      </div>
+
+      <div class="card">
+        <h3> الالتزام بالمواعيد</h3>
+        <p>نحترم وقتك ونلتزم بالمواعيد.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="footer">
+  <h2>ابتسامتك تبدأ من هنا</h2>
+  <button>احجز موعدك الآن</button>
+</section>
+
+
+
+
+
+  <script>
+  const toggle = document.getElementById("menu-toggle");
+  const nav = document.querySelector("nav");
+
+  toggle.onclick = () => {
+    nav.classList.toggle("active");
+  };
+</script>
+</body>
+</html>

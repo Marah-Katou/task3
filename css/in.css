@@ -1,0 +1,299 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  direction: rtl;
+  background: #f9fbfd;
+}
+
+.navbar {
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 10%;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1f7fc1;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #1f7fc1;
+}
+
+.btn-nav {
+  background: #1f7fc1;
+  color: #fff !important;
+  padding: 8px 20px;
+  border-radius: 25px;
+}
+
+
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+@media (max-width:1100px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #fff;
+    width: 100%;
+    display: none;
+  }
+
+  nav.active {
+    display: block;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    padding: 20px;
+  }
+}
+section {
+  padding: 60px 10%;
+  text-align: center;
+    color: #117ca0;
+
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 10%;
+  background: linear-gradient(to left, #1f7fc1, #4facfe);
+  color: #fff;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+.hero-buttons .btn {
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+.btn.primary {
+  background: #fff;
+  color: #1f7fc1;
+  transition-duration: 1s;
+  border: 2px solid #fff;
+}
+
+.btn.primary:hover{
+  background: #1f7fc1;
+  color: white;
+  border: 2px solid #fff;
+
+}
+
+.btn.secondary {
+  border: 2px solid #fff;
+  color: #fff;
+  transition-duration: 1s;
+}
+.btn.secondary:hover {
+  border: 2px solid #fff;
+  color: #1f7fc1;
+  background-color: white;
+}
+.hero-image img {
+  max-width: 420px;
+}
+
+
+.in-dental{
+  text-align: center;
+  color: #1f7fc1;
+  margin-top: 30px;
+}
+.values {
+  color: #0b6c8c;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 30px;
+}
+.values h2{
+  text-align: center;
+}
+
+.value {
+  padding: 30px;
+  text-align: center;
+}
+.value {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid white;
+  transition: 0.3s;
+  transition-duration: 1s;
+}
+
+.value:hover {
+  transform: translateY(-8px);
+     background-color: #4DA6FF;
+  color: white;
+  border: 1px solid white;
+}
+
+.value h4 {
+  margin-top: 10px;
+}
+
+
+
+
+
+.cta {
+  color:#117ca0;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+ul li{
+  list-style-type: none;
+}
+
+
+
+.services-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+    color: #117ca0;
+
+}
+
+.service-box {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+}
+
+input, textarea {
+  width: 60%;
+  padding: 10px;
+  margin: 10px 0;
+  color: #117ca0;
+  border: 1px solid #117ca0;
+  font-size: 20px;
+}
+input,textarea:focus{
+  color: #117ca0;
+  border: 1px solid #117ca0;
+
+}
+
+
+.submit {
+  background: white;
+  color: #117ca0;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 12px;
+  font-size: 20px;
+  cursor: pointer;
+  transition-duration: 1s;
+  border: 3px solid #117ca0;
+  margin-top: 10px;
+
+}
+.submit:hover{
+   background-color: #117ca0;
+  color: white;
+  border: 3px solid white;
+}
+
+
+
+
+
+
+
+@media (max-width: 1100px) {
+
+  .hero-content h1{
+    font-size: 25px;
+  }
+  .hero{
+    display: block;
+  }
+}
+
+
+
+
+.site-footer {
+  background:#117ca0; 
+  padding: 30px 15px;
+  text-align: center;
+}
+
+
+
+.footer-location {
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.footer-copyright {
+  font-size: 13px;
+  color: #fff;
+  opacity: 0.9;
+}

@@ -1,0 +1,177 @@
+body {
+  font-family: 'Cairo', sans-serif;
+  margin: 0;
+  background: #f5f9fb;
+  color: #333;
+}
+
+
+
+.navbar {
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 10%;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1f7fc1;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #1f7fc1;
+}
+
+.btn-nav {
+  background: #1f7fc1;
+  color: #fff !important;
+  padding: 8px 20px;
+  border-radius: 25px;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+@media (max-width:1100px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #fff;
+    width: 100%;
+    display: none;
+  }
+
+  nav.active {
+    display: block;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    padding: 20px;
+  }
+}
+
+.hero {
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to left, #4DA6FF, #6FCF97);
+}
+
+
+
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.hero h1{
+  font-size: 30px;
+}
+.hero p{
+  font-size: 25px;
+}
+
+.section.light {
+  background: #ffffff;
+}
+
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid white;
+  transition: 0.3s;
+  transition-duration: 1s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+     background-color: #4DA6FF;
+  color: white;
+  border: 1px solid white;
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.card span {
+  color: #0b6c8c;
+  font-weight: bold;
+}
+
+.footer {
+  background: #4DA6FF;
+  color: white;
+  text-align: center;
+  padding: 20px 20px;
+}
+
+.footer h2 {
+  margin-bottom: 20px;
+}
+
+.footer button {
+  background: white;
+  color: #4DA6FF;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition-duration: 1s;
+  border: 1px solid white;
+
+}
+.footer button:hover{
+   background-color: #4DA6FF;
+  color: white;
+  border: 1px solid white;
+}
+
+
+
